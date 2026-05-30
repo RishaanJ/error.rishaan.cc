@@ -69,19 +69,11 @@ export default async function NotFound() {
 
           <div className="flex flex-col gap-1">
             <h2 className="text-3xl sm:text-4xl font-semibold text-zinc-100 leading-tight tracking-tight">
-              {subdomain ? (
-                <>
-                  <span className="text-indigo-400">{subdomain}</span> doesn&apos;t
-                  <br />
-                  exist yet.
-                </>
-              ) : (
                 <>
                   hey, this one
                   <br />
                   doesn&apos;t exist yet.
                 </>
-              )}
             </h2>
           </div>
 
